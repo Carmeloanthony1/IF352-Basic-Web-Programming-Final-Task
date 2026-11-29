@@ -1,0 +1,10 @@
+:root {
+  --bs-primary: #4A2619;   --bs-primary-rgb: 74, 38, 25;
+  --bs-secondary: #9C8777; --bs-secondary-rgb: 156, 135, 119;
+  --bs-warning: #A5694A;   --bs-warning-rgb: 165, 105, 74;
+  --bs-danger: #B3472F;    --bs-danger-rgb: 179, 71, 47;
+  --bs-light: #F5F2EA;     --bs-light-rgb: 245, 242, 234;
+  --bs-dark: #0F1413;      --bs-dark-rgb: 15, 20, 19;
+  --bs-body-bg: #CDCABF;
+  --bs-body-color: #0F1413;
+}
