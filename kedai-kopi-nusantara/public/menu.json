@@ -4,7 +4,7 @@
     "name": "Kopi Gayo",
     "category": "Coffee-Based",
     "price": 22000,
-    "image": "kopi-gayo.jpg",
+    "image": "https://dikemas.com/uploads/2020/07/mengenal-kopi-aceh-gayo-dan-alasan-jadi-kopi-termahal-di-dunia.jpg",
     "description": "Kopi hitam single origin dari dataran tinggi Gayo, Aceh, dengan rasa fruity dan sedikit asam.",
     "available": true
   },
@@ -13,7 +13,7 @@
     "name": "Kopi Toraja",
     "category": "Coffee-Based",
     "price": 23000,
-    "image": "kopi-toraja.jpg",
+    "image": "https://awsimages.detik.net.id/community/media/visual/2023/01/18/fakta-biji-kopi-toraja.jpeg?w=724",
     "description": "Kopi khas Toraja dengan karakter earthy dan body yang kuat.",
     "available": true
   },
@@ -22,7 +22,7 @@
     "name": "Kopi Kintamani",
     "category": "Coffee-Based",
     "price": 22000,
-    "image": "kopi-kintamani.jpg",
+    "image": "https://pasarrakyatbali.com/cdn/shop/products/coffee_508x.jpg?v=1647852058",
     "description": "Kopi dari dataran tinggi Kintamani, Bali, dengan sentuhan rasa jeruk yang segar.",
     "available": false
   },
@@ -31,7 +31,7 @@
     "name": "Cappuccino",
     "category": "Coffee-Based",
     "price": 25000,
-    "image": "cappuccino.jpg",
+    "image": "https://dikemas.com/uploads/2020/09/Resep-Kopi-Cappucino-Minuman-Terpopuler-di-Coffee-Shop.jpg",
     "description": "Espresso dipadukan susu panas dan foam lembut di atasnya.",
     "available": true
   },
@@ -40,7 +40,7 @@
     "name": "Caramel Latte",
     "category": "Coffee-Based",
     "price": 27000,
-    "image": "caramel-latte.jpg",
+    "image": "https://cdn1-production-images-kly.akamaized.net/8dhahxOe-WKk5WV9BdT0RoKUpUM=/1280x720/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9300562/original/031217500_1784359319-4989537506574714060.jpeg",
     "description": "Espresso, susu, dan sirup karamel dengan rasa manis yang pas.",
     "available": true
   },
@@ -49,7 +49,7 @@
     "name": "Matcha Latte",
     "category": "Non-Coffee",
     "price": 26000,
-    "image": "matcha-latte.jpg",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqmDVnpKiATvVgJ1rAugBOgFqkPCXojzYeYNw6OIVPNF4Y9f8XpnGxjPgQ&s=10",
     "description": "Bubuk teh hijau Jepang dicampur susu segar, creamy dan menyegarkan.",
     "available": true
   },
@@ -58,7 +58,7 @@
     "name": "Chocolate Milkshake",
     "category": "Non-Coffee",
     "price": 24000,
-    "image": "choco-milkshake.jpg",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlpLjRxAAMdCREsBc3UgnDwAd8WUrlE5S2zou4psa6x3051Mhiuz_burv8&s=10",
     "description": "Minuman cokelat dingin dengan whipped cream di atasnya.",
     "available": true
   },
@@ -67,7 +67,7 @@
     "name": "Thai Tea",
     "category": "Non-Coffee",
     "price": 20000,
-    "image": "thai-tea.jpg",
+    "image": "https://media.indozone.id/crop/0x0:0x0/images/2025/10/06/1759764194_68e3dee2460f3_6275841496531537016.jpg",
     "description": "Teh khas Thailand yang manis dan creamy dengan susu.",
     "available": true
   },
@@ -76,7 +76,7 @@
     "name": "Lemon Tea",
     "category": "Non-Coffee",
     "price": 18000,
-    "image": "lemon-tea.jpg",
+    "image": "https://assets.unileversolutions.com/recipes-v2/257895.jpg",
     "description": "Teh segar dengan perasan lemon asli, cocok untuk cuaca panas.",
     "available": false
   },
@@ -85,7 +85,7 @@
     "name": "Croissant Butter",
     "category": "Snacks",
     "price": 18000,
-    "image": "croissant.jpg",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNs_frN6KF-IbKrMIDb734hamP067LlYuFT0PUlEm56Pro2uZzW_AHm9Q&s=10",
     "description": "Pastry berlapis mentega khas Prancis, renyah di luar dan lembut di dalam.",
     "available": true
   },
@@ -94,7 +94,7 @@
     "name": "Pisang Goreng Keju",
     "category": "Snacks",
     "price": 15000,
-    "image": "pisang-goreng.jpg",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvILUeJSKdkEu_xuWn6QCvIOHxndMkgt2Op1ins5MJ0aOPte9H8JyznU&s=10",
     "description": "Pisang goreng crispy dengan taburan keju parut dan susu kental manis.",
     "available": true
   },
@@ -103,7 +103,7 @@
     "name": "Roti Bakar Cokelat",
     "category": "Snacks",
     "price": 17000,
-    "image": "roti-bakar.jpg",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7evQ6WLfgdlwZy9SkkVSMSRXEVy5GvDwth-Eupke-Yg&s=10",
     "description": "Roti bakar dengan isian cokelat leleh, disajikan hangat.",
     "available": true
   },
@@ -112,7 +112,7 @@
     "name": "Nasi Goreng Kampung",
     "category": "Snacks",
     "price": 28000,
-    "image": "nasi-goreng.jpg",
+    "image": "https://asset.kompas.com/crops/Slbj_ngGVguffqNkbgjtdZqd8OU=/13x7:700x465/1200x800/data/photo/2021/09/24/614dc6865eb24.jpg",
     "description": "Nasi goreng sederhana ala kampung dengan telur mata sapi dan kerupuk.",
     "available": true
   }

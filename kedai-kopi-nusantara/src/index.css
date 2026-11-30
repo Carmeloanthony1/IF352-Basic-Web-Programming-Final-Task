@@ -8,3 +8,28 @@
   --bs-body-bg: #CDCABF;
   --bs-body-color: #0F1413;
 }
+
+.btn-primary {
+  --bs-btn-bg: #4A2619;
+  --bs-btn-border-color: #4A2619;
+  --bs-btn-color: #F5F2EA;
+  --bs-btn-hover-bg: #3a1d13;
+  --bs-btn-hover-border-color: #3a1d13;
+  --bs-btn-hover-color: #F5F2EA;
+  --bs-btn-active-bg: #2e160e;
+  --bs-btn-active-border-color: #2e160e;
+  --bs-btn-active-color: #F5F2EA;
+  --bs-btn-disabled-bg: #9C8777;
+  --bs-btn-disabled-border-color: #9C8777;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #4A2619;
+  --bs-btn-border-color: #4A2619;
+  --bs-btn-hover-bg: #A5694A;
+  --bs-btn-hover-border-color: #A5694A;
+  --bs-btn-hover-color: #F5F2EA;
+  --bs-btn-active-bg: #A5694A;
+  --bs-btn-active-border-color: #A5694A;
+  --bs-btn-active-color: #F5F2EA;
+}
