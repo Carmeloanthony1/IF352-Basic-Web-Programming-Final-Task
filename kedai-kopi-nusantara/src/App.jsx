@@ -21,7 +21,7 @@ export default function App(){
     <body className="bg-body-bg p-4 gap-4">
       <div className="d-flex flex-column gap-3">
         <Navbar/>
-        <div className="d-flex flex-column gap-2">
+        <div className="d-flex flex-column gap-2 py-3">
           <h2 className="border-4 border-secondary border-bottom" style={{width: "fit-content"}}>Menu</h2>
           <div className="d-flex gap-3" style={{width: "40%"}}>
             {category.map((cat) => (
@@ -32,11 +32,36 @@ export default function App(){
               </button>
             ))}
           </div>
-          {menu.map((menu) => (
-            <div key = {menu.id} className="d-flex flex-wrap gap-3" style={{width : "250px"}}>
-              <img src={menu.image} alt={menu.name}/>
+          <div className="row mt-2 g-2">
+            <div className="col-12 col-xl-7">
+              <div className="row row-cols-1 row-cols-md-2 row-cols-xl-3 gy-4 gx-3">
+                {menu.map((item) => (
+                  <div key = {item.id} className="col">
+                    <div className="card h-100 d-flex flex-column shadow-sm overflow-hidden">
+                      <div style={{ height: "200px"}}>
+                        <img className = "w-100 h-100 d-block" style={{objectFit: "cover"}} src={item.image} alt={item.name}/>
+                      </div>
+                      <div className="bg-primary text-white p-3 d-flex flex-column justify-content-between flex-grow-1">
+                      <div>
+                        <h3>{item.name}</h3>
+                        <h4>{item.category}</h4>
+                        <h3>{item.price}</h3>
+                      </div>
+                      <button>Add</button>
+                    </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+          </div>
+            <div className="col-12 col-xl-5">
+              <div>
+                <h2>Shopping Cart</h2>
+              </div>
             </div>
-          ))}
+            
+          </div>
+
         </div>
       </div>
     </body>
