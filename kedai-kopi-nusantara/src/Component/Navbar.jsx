@@ -1,7 +1,7 @@
 import { useState } from "react";
 export default function Navbar({ totalcart = 0}){
     return(
-    <nav className="d-flex bg-secondary">
+    <nav className="d-flex bg-secondary rounded-3">
         <div className="d-flex flex-row w-100 justify-content-between p-3">
             <h2>KOPI NUSANTARA</h2>
             <div className="position-relative">

@@ -22,11 +22,11 @@ export default function App(){
       <div className="d-flex flex-column gap-3">
         <Navbar/>
         <div className="d-flex flex-column gap-2 py-3">
-          <h2 className="border-4 border-secondary border-bottom" style={{width: "fit-content"}}>Menu</h2>
-          <div className="d-flex gap-3" style={{width: "40%"}}>
+          <h2 className="border-4 border-primary border-bottom fs-1 fw-bold" style={{width: "fit-content"}}>Menu</h2>
+          <div className="d-flex gap-3" style={{width: "60%"}}>
             {category.map((cat) => (
               <button 
-                style={{width: "180px", height: "50px"}} 
+                style={{width: "330px", height: "50px"}} 
                 className={`btn rounded-3 px-3 ${selected === cat ? "btn-light" : "btn-primary"}`} 
                 onClick={() => {setSelected(cat)}}>{cat}
               </button>
@@ -37,17 +37,17 @@ export default function App(){
               <div className="row row-cols-1 row-cols-md-2 row-cols-xl-3 gy-4 gx-3">
                 {menu.map((item) => (
                   <div key = {item.id} className="col">
-                    <div className="card h-100 d-flex flex-column shadow-sm overflow-hidden">
+                    <div className="card h-100 d-flex flex-column shadow-xl overflow-hidden">
                       <div style={{ height: "200px"}}>
                         <img className = "w-100 h-100 d-block" style={{objectFit: "cover"}} src={item.image} alt={item.name}/>
                       </div>
                       <div className="bg-primary text-white p-3 d-flex flex-column justify-content-between flex-grow-1">
-                      <div>
-                        <h3>{item.name}</h3>
+                      <div className="mb-3">
+                        <h3 className="fw-bold">{item.name}</h3>
                         <h4>{item.category}</h4>
                         <h3>{item.price}</h3>
                       </div>
-                      <button>Add</button>
+                      <button className="rounded-3" style={{width : "100%", height: "50px"}}>Add</button>
                     </div>
                     </div>
                   </div>
