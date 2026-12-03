@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import './index.css'
 import Navbar from "./Component/Navbar";
 import Itemdetail from "./Component/Itemdetail";
+import Form from "./Component/Form";
 export default function App(){
   const category = ["All", "Coffee", "Non-Coffee", "Snacks"];
   const [selected, setSelected] = useState("");
@@ -70,7 +71,7 @@ export default function App(){
             {category.map((cat) => (
               <button 
                 style={{width: "330px", height: "50px"}} 
-                className={`btn rounded-3 px-3 ${selected === cat ? "btn-light" : "btn-primary"}`} 
+                className={`btn rounded-3 px-3 ${selected === cat ? "btn-light border-primary" : "btn-primary"}`} 
                 onClick={() => {setSelected(cat)}}>{cat}
               </button>
             ))}
@@ -108,6 +109,7 @@ export default function App(){
               <h2 className="text-light">Shopping Cart</h2>
             </div>
             <div className="d-flex flex-column gap-2 bg-light p-2">
+              <div className="d-flex flex-column gap-2 pe-1" style={{ height: "300px", overflowY: "auto", overflowX: "hidden" }}>
               {cart.map((item) => (
                 <Itemdetail
                   key={item.id} item={item}
@@ -115,14 +117,17 @@ export default function App(){
                   Remove = {handle_remove}
                 />
               ))}
+              </div>
               <hr className="border border-primary border-2 opacity-75 my-2" />              
               <div className="d-flex flex-row-reverse p-2 gap-2">
-                <span className="bg-secondary fs-5 fw-bold">{total}</span>
+                <span className="bg-secondary fs-5 fw-bold">Rp.{total}</span>
                 <span className="fs-5 fw-bold">Total :</span>
               </div>
+              <hr className="border border-primary border-2 opacity-75 my-2" />              
+              <Form />
             </div>
           </div>
-      </div>
+        </div>
       </div>
     </body>
   );

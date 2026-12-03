@@ -77,3 +77,11 @@
   text-align: center;
   user-select: none;
 }
+
+.input-group .form-control:focus,
+.form-control:focus,
+input:focus {
+  border-color: #4a3525 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
