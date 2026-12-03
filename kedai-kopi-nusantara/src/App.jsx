@@ -19,9 +19,9 @@ export default function App(){
 
   return(
     <body className="bg-body-bg p-4 gap-4">
-      <div className="d-flex flex-column gap-3">
-        <Navbar/>
-        <div className="d-flex flex-column gap-2 py-3">
+      <Navbar/>
+      <div className="d-flex flex-rows gap-3">
+        <div className="d-flex flex-column gap-2 py-3 col-12 col-xl-7">
           <h2 className="border-4 border-primary border-bottom fs-1 fw-bold" style={{width: "fit-content"}}>Menu</h2>
           <div className="d-flex gap-3" style={{width: "60%"}}>
             {category.map((cat) => (
@@ -33,7 +33,7 @@ export default function App(){
             ))}
           </div>
           <div className="row mt-2 g-2">
-            <div className="col-12 col-xl-7">
+            <div className="pe-2" style={{maxHeight: "70vh", overflowY: "auto", overflowX: "hidden"}}>
               <div className="row row-cols-1 row-cols-md-2 row-cols-xl-3 gy-4 gx-3">
                 {menu.map((item) => (
                   <div key = {item.id} className="col">
@@ -54,15 +54,13 @@ export default function App(){
                 ))}
               </div>
           </div>
-            <div className="col-12 col-xl-5">
-              <div>
-                <h2>Shopping Cart</h2>
-              </div>
-            </div>
-            
           </div>
-
         </div>
+        <div className="col-12 col-xl-5 p-3" style={{height: "100%"}}>
+          <div className="border">
+            <h2>Shopping Cart</h2>
+          </div>
+      </div>
       </div>
     </body>
   );
