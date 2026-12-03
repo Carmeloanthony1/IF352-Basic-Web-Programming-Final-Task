@@ -33,3 +33,47 @@
   --bs-btn-active-border-color: #A5694A;
   --bs-btn-active-color: #F5F2EA;
 }
+
+.qty-stepper {
+  border: 1px solid #d6cbbd;
+  border-radius: 999px;
+  background-color: #ffffff;
+  overflow: hidden;
+  height: 30px;
+}
+
+.qty-btn {
+  width: 28px;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: #4a3525;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.qty-btn:hover {
+  background-color: #f3ece2;
+  color: #2b1d12;
+}
+
+.qty-btn:active {
+  background-color: #4a3525;
+  color: #ffffff;
+}
+
+.qty-value {
+  min-width: 26px;
+  padding: 0 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2b1d12;
+  text-align: center;
+  user-select: none;
+}
