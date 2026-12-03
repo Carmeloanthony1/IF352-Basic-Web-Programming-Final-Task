@@ -4,14 +4,14 @@ export default function Itemdetail({ item}){
     return(
         <div>
             <div>
-                <h3>{menu.name}</h3>
+                <h3>{item.name}</h3>
                 <div>
                     <button>-</button>
                     <span>{quantity}</span>
                     <button>+</button>
                 </div>
             </div>
-            <span>{menu.price * quantity}</span>
+            <span>{item.price * quantity}</span>
         </div>
     );
 }

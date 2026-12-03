@@ -5,7 +5,21 @@ export default function App(){
   const category = ["All", "Coffe", "Non-Coffe", "Snacks"];
   const [selected, setSelected] = useState("");
   const [menu, setMenu] = useState([]);
+  const [cart, setCart] = useState([]);
   
+  const handlecart = (item) => {
+    setCart((prevCart) => {
+      const exist_index = prevCart.findIndex((cart_item) => cart_item.id === item.id);
+
+      if(exist_index !== -1) {
+          return prevCart.map((cart_item, idx) => {
+            idx === exist_index ? {...cart_item, quantity: cart_item.quantity + 1} : cart_item
+          });
+      }
+      return [...prevCart, {...item, quantity: 1}];
+    });
+  } 
+
   useEffect(() => {
       fetch("/menu.json")
         .then((res) => {
@@ -47,7 +61,7 @@ export default function App(){
                         <h4>{item.category}</h4>
                         <h3>{item.price}</h3>
                       </div>
-                      <button className="rounded-3" style={{width : "100%", height: "50px"}}>Add</button>
+                      <button onClick = {() => handlecart(item)} className="rounded-3" style={{width : "100%", height: "50px"}}>Add</button>
                     </div>
                     </div>
                   </div>
